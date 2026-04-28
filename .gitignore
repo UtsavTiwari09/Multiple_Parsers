@@ -1,0 +1,6 @@
+{
+  "name": "Parser Analyzer",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "LL(1) and LR(0) Parser Analyzer with FIRST/FOLLOW and DFA Generation"
+}
